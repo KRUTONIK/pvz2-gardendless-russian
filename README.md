@@ -2,7 +2,7 @@
 
 **0.16.31, предварительный выпуск.** Проверены оригинальные данные полной Windows Tauri и Lite. Отображение текста, применение мода GP-Next и работа Font Fixer в игре ожидают проверки.
 
-[Скачать ZIP и Font Fixer для 0.16.31](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/tag/ru-0.16.31-rc1) · [Релиз для 0.14.0](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/tag/v1.0.0)
+[Скачать ZIP для проверки 0.16.31](localization/PvZ2_Gardendless_Russian_0.16.31.zip) · [Релиз для 0.14.0](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/tag/v1.0.0)
 
 ## Установка и проверка
 
