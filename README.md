@@ -6,8 +6,8 @@
 
 ## Скачать
 
-- [PvZ2_Gardendless_Russian_0.16.31.zip](https://raw.githubusercontent.com/KRUTONIK/pvz2-gardendless-russian/main/localization/PvZ2_Gardendless_Russian_0.16.31.zip) — русификатор для тестирования.
-- [PvZ2_Gardendless_Font_Fixer_1.0.exe](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/download/v1.0.0/PvZ2_Gardendless_Font_Fixer_1.0.exe) — исправление отображения кириллицы.
+- [PvZ2_Gardendless_Russian_0.16.31.zip](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/download/v1.1.0/PvZ2_Gardendless_Russian_0.16.31.zip) — русификатор.
+- [PvZ2_Gardendless_Font_Fixer_1.0.exe](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/download/v1.1.0/PvZ2_Gardendless_Font_Fixer_1.0.exe) — исправление отображения кириллицы.
 
 Для версии игры 0.14.0 доступен [релиз v1.0](https://github.com/KRUTONIK/pvz2-gardendless-russian/releases/tag/v1.0.0).
 
@@ -32,6 +32,6 @@
 - PvZ2 Gardendless 0.16.31, полная версия и Lite
 - Windows x64, Tauri
 
-Сборка v1.1 ожидает проверки в игре. [Инструкция для тестировщика](INSTALL-TEST-RU.md)
+[Инструкция для тестировщика](INSTALL-TEST-RU.md)
 
 Исходный код Font Fixer находится в каталоге [`font-fixer`](font-fixer/).
