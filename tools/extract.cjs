@@ -6,8 +6,12 @@ const [exe, output] = process.argv.slice(2);
 const binary = fs.readFileSync(exe);
 const offsets = new Map();
 const pattern = /\/assets\/resources\/(?:config|import\/[a-f0-9]{2}\/[a-f0-9-]+)\.json/g;
-for (const match of binary.toString('latin1').matchAll(pattern)) {
-  offsets.set(match[0], match.index + match[0].length);
+const chunkSize = 8 * 1024 * 1024;
+for (let start = 0; start < binary.length; start += chunkSize) {
+  const block = binary.toString('latin1', start, Math.min(start + chunkSize + 128, binary.length));
+  for (const match of block.matchAll(pattern)) {
+    offsets.set(match[0], start + match.index + match[0].length);
+  }
 }
 function resource(name) {
   const start = offsets.get('/assets/resources/' + name + '.json');
