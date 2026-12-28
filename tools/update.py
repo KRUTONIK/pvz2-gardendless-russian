@@ -92,7 +92,7 @@ def main():
     manifest = dict(uuid=UUID, name="Русификатор PvZ2 Gardendless", version="1.1.0",
                     description=f"Предварительный перевод {args.version} для Windows Tauri",
                     author="KRUTONIK", gameVersion=args.version, packFormatVersion=1,
-                    apiVersion=2, priority=100, js=dict(entry="scripts/main.js", reloadable=False),
+                    apiVersion=2, priority=100, js=dict(entry="scripts/main.js", reloadable=True),
                     requiredGpNextFeatures=["experimental.jsModding"])
     script = (HERE / "runtime.mjs").read_text(encoding="utf-8").replace("/*__CATALOG__*/{}", dump(used).strip())
     files = {"pack.json": dump(manifest), "jsons/lang/lang.json": dump(language), "scripts/main.js": script}
